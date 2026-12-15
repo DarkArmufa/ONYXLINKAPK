@@ -1,8 +1,37 @@
-# ONYXLINKAPK
+<div align="center">
 
-ONYXLINK v3.1.7 release with NEW UI & Hologram Dashboard and built APK.
+# <ctrl42> ONXY PROJECT
 
-- Build: 🚀 Release • ⚡ KENCANG
-- Assets: XONXY-v3.1.7.apk (102.77 MB)
+Innovation • Technology • Development
 
-Download APK: https://github.com/DarkArmufa/ONYXLINKAPK/releases
+![Project](https://img.shields.io/badge/PROJECT-ONXY-black?style=for-the-badge)
+![Developer](https://img.shields.io/badge/DEVELOPER-ARMUFA-purple?style=for-the-badge)
+![Status](https://img.shields.io/badge/STATUS-ACTIVE-green?style=for-the-badge)
+
+</div>
+
+---
+
+## About ONXY
+
+ONXY is an independent software development project focused on modern applications, artificial intelligence, automation, and digital innovation.
+
+## Download
+
+Download the latest available version through the Releases section of this repository.
+
+## Developer
+
+- Name: Armufa
+- Project: ONXY
+- Platform: GitHub
+
+---
+
+<div align="center">
+
+POWERED BY ONXY PROJECT
+
+© 2026 ONXY
+
+</div>
